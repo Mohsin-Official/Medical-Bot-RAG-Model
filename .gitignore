@@ -1,0 +1,23 @@
+# Environment Variables
+.env
+
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Egg Info
+*.egg-info/
+
+# Pinecone and Model Cache
+.cache/
+
+# Windows
+Thumbs.db
+Desktop.ini
